@@ -15,7 +15,7 @@ export default function BalanceChecker() {
   const [error, setError] = useState<string | null>(null);
 
   // Replace with your deployed contract address on Arbitrum Stylus
-  const CONTRACT_ADDRESS = "0xda52b25ddB0e3B9CC393b0690Ac62245Ac772527";
+  const CONTRACT_ADDRESS = "0x9B86fa80a1cf6d4ca4673Df8a3ADF67207Bf54f4";
   const CONTRACT_ABI = [
     {
       inputs: [
